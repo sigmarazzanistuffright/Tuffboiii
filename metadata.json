@@ -1,0 +1,8 @@
+{
+  "name": "Larder & Lingua",
+  "description": "Learn world languages through authentic regional recipes, bilingual cooking steps, native pronunciation, and culinary flashcards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
